@@ -1,3 +1,6 @@
+ provider "azurerm" {
+    
+ }
 resource "azurerm_virtual_network" "vnet" {
 name ="vnet36"
 resource_group_name = "TCS-TF-Labs"
@@ -7,3 +10,4 @@ tags = {
 "purpose" = "demo_github"
 }
 }
+ 
