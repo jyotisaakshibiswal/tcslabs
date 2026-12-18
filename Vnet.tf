@@ -1,6 +1,6 @@
- provider "azurerm" {
-    
- }
+  provider "azurerm" {
+    features{}
+  }
 resource "azurerm_virtual_network" "vnet" {
 name ="vnet36"
 resource_group_name = "TCS-TF-Labs"
